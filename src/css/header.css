@@ -1,0 +1,33 @@
+header {
+  display: flex;
+  background: linear-gradient(to right, rgba(230, 199, 0, 0.875), rgba(0, 255, 132, 0.903));
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  font-size: 20px;
+  justify-content: center;
+  padding: 18px;
+  gap: 30px;
+  align-items: center;
+  z-index: 7;
+}
+.logo {
+  font-size: 22px;
+}
+
+@media (max-width: 500px) {
+  header {
+    font-size:17px;
+    justify-content: left;
+  }
+}
+header a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-family: "Stack Sans Notch", sans-serif;
+}
+header a:hover {
+  color: #474747;
+}

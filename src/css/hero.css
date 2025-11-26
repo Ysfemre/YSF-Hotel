@@ -1,0 +1,61 @@
+.image {
+  width: 100%;
+  height: 95vh;
+  z-index: 1;
+  text-align: center;
+}
+.imgHotel {
+  margin-top: 50px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  position: fixed;
+  filter: blur(3px);
+}
+.greyimg {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 95vh;
+  opacity: 0.3;
+  filter: sepia(100%);
+  filter: invert(100%);
+}
+.Explore-Button {
+  position: absolute;
+  z-index: 2;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 30px;
+  text-transform: uppercase;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+  background-color: transparent;
+  cursor: pointer;
+  width: 90%;
+  border: 2px solid wheat;
+  border-radius: 50px;
+}
+
+.Explore-Button:hover {
+  border: 2px solid rgb(255, 255, 255);
+  background-color: #47474797;
+}
+
+.Explore-Button .spn2 {
+  position: relative;
+  z-index: 3;
+  text-decoration: none;
+  border: none;
+  background-color: transparent;
+}
+@media (max-width: 500px) {
+  .image {
+    width: 100%;
+  }
+}

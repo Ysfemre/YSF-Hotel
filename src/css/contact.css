@@ -1,0 +1,38 @@
+.Contact{
+  position: relative;
+  background-color:#dcdcdc;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;  
+  padding-bottom: 50px;
+  gap: 25px;
+  font-size: large;
+  color: #2f2f2f;
+}
+.Contact a{
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s ease-in-out;
+  background-color: #3b3b3b;
+  padding: 10px;
+  border-radius: 10px;
+  display: block;
+  width: 230px;
+  text-align: center  ;
+}
+.Contact a:hover{
+  color: rgb(0, 225, 255);
+  background-color: #000000;
+}
+.Contact::before{
+  content: 'Contact';
+  color: #000000;
+  font-size: 30px;
+  border-bottom: 1px solid rgb(255, 255, 255);
+}
+.Contact::after{
+  content:'©YSFEmreCelik' ;
+}

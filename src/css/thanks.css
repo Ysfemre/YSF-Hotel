@@ -1,0 +1,144 @@
+.ThanksContainerBody{
+  margin: 0;
+  padding-top: 50px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2d3436;
+}
+.thanksContainer {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px); 
+  border-radius: 24px;
+  padding-top: 45px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.5);
+  max-width: 600px;
+  width: 93%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.thanksContainer h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  line-height: 1.4;
+  letter-spacing: -0.5px;
+}
+
+.HomePageButton {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #636e72;
+  background: #f1f2f6;
+  padding: 10px 20px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.HomePageButton:hover {
+  background: #2d3436;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+#billInfoArea {
+  background: #fff;
+  border: 1px solid #e1e4e8;
+  border-radius: 16px;
+  padding: 25px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+
+#billInfoArea h2:first-of-type {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.BillPdfButton {
+  background: linear-gradient(135deg, #0984e3 0%, #74b9ff 100%);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 10px 20px rgba(9, 132, 227, 0.3);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.BillPdfButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(9, 132, 227, 0.4);
+}
+
+.BillPdfButton:active {
+  transform: scale(0.98);
+}
+
+#billInfoDetail {
+  padding-left: 25px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px dashed #dfe6e9; 
+}
+
+#billInfoDetail h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3436;
+  margin-bottom: 15px;
+}
+
+
+#billInfo p {
+  display: flex;
+  justify-content: space-between; 
+  font-size: 15px;
+  color: #636e72;
+  margin: 12px 0;
+  border-bottom: 1px solid #f1f2f6;
+  padding-bottom: 8px;
+}
+
+
+#billInfo p:last-child {
+  border-bottom: none;
+  font-size: 13px;
+  color: #b2bec3;
+  justify-content: flex-end;
+  margin-top: 20px;
+  font-style: italic;
+}
+
+
+#billInfo p:nth-last-child(2) {
+  font-weight: 800;
+  color: #00b894; 
+  font-size: 18px;
+  border-bottom: none;
+  background: #f0fff4;
+  padding: 10px;
+  border-radius: 8px;
+}

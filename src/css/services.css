@@ -1,0 +1,22 @@
+.services > * {
+  padding: 10px;
+  font-size: larger;
+  width: 250px;
+  height: 150px;
+  text-align: center;
+}
+.services {
+  display: flex;
+  gap: 15px;
+  padding: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 4;
+  background-color: #f9f9f9;
+}
+.icon {
+  font-size: 50px;
+  color: rgb(0, 87, 87);
+}
