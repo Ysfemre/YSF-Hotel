@@ -4,9 +4,7 @@ This project is a beginner-level web application that simulates hotel reservatio
 
 It was created to grasp modern web development logic and reinforce concepts such as **Component structure**, **React Router**, and **State management**. This marks my first step into the world of React.
 
-## 🚀 Live Demo
-You can view the live project here:
-👉 **[link]** ## 📸 Screenshots
+📸 Screenshots
 
 ![Home Page](public/HomeScreen.png) 
 ![Reservation Page](public/ReservationScreen.png) 
