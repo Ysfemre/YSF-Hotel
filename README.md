@@ -4,7 +4,11 @@ This project is a beginner-level web application that simulates hotel reservatio
 
 It was created to grasp modern web development logic and reinforce concepts such as **Component structure**, **React Router**, and **State management**. This marks my first step into the world of React.
 
-📸 Screenshots
+## 🌐 Live Demo
+
+**[ysfemre.github.io/YSF-Hotel](https://ysfemre.github.io/YSF-Hotel/)**
+
+## 📸 Screenshots
 
 ![Home Page](public/HomeScreen.png) 
 ![Reservation Page](public/ReservationScreen.png) 
@@ -34,12 +38,12 @@ If you want to try the project on your local machine:
 
 1.  Clone the project:
     ```bash
-    git clone [https://github.com/Ysfemre/YSF-Hotel.git](https://github.com/Ysfemre/YSF-Hotel.git)
+    git clone https://github.com/Ysfemre/YSF-Hotel.git
     ```
 
 2.  Enter the project directory and install dependencies:
     ```bash
-    cd ysf-hotels
+    cd YSF-Hotel
     npm install
     ```
 
@@ -49,7 +53,11 @@ If you want to try the project on your local machine:
     ```
 
 ## 📝 Developer Note
-This project is an educational and experimental project for me. The code structure, CSS naming, and file organization are focused on learning rather than professional standards. It is open to improvement and refactoring.
+This was my first React project, built to learn components, routing and state management. Suggestions and pull requests are welcome.
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
 
 ---
 **Developer:** Yusuf
