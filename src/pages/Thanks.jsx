@@ -45,7 +45,7 @@ function Thanks() {
     <>
       <div className="ThanksContainerBody">
         <div className="thanksContainer">
-          <a className="HomePageButton" href="/">
+          <a className="HomePageButton" href="#/">
             Go To Home Page
           </a>
           <h1>We have sent you an email regarding your reservation.📬</h1>
